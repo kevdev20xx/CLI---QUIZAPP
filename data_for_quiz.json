@@ -1,0 +1,1532 @@
+{
+  "message": "this file contains all the data: questions for each subject (Math, Physics, Programming, History and Politics respectively) to be used in the game 'QUIZ GAME APP'",
+  "data": [
+    {
+      "subject": "mathematics",
+      "data": [
+        {
+          "question": "What is 5 + 7?",
+          "options": [
+            "10",
+            "12",
+            "14",
+            "11"
+          ],
+          "answer": "12"
+        },
+        {
+          "question": "What is 9 × 8?",
+          "options": [
+            "72",
+            "64",
+            "81",
+            "69"
+          ],
+          "answer": "72"
+        },
+        {
+          "question": "What is 15 − 6?",
+          "options": [
+            "12",
+            "10",
+            "9",
+            "11"
+          ],
+          "answer": "9"
+        },
+        {
+          "question": "What is the square root of 49?",
+          "options": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "answer": "7"
+        },
+        {
+          "question": "What is 100 ÷ 25?",
+          "options": [
+            "3",
+            "2",
+            "5",
+            "4"
+          ],
+          "answer": "5"
+        },
+        {
+          "question": "What is 2³?",
+          "options": [
+            "6",
+            "9",
+            "8",
+            "12"
+          ],
+          "answer": "8"
+        },
+        {
+          "question": "What is the perimeter of a square with side 5?",
+          "options": [
+            "10",
+            "20",
+            "25",
+            "15"
+          ],
+          "answer": "20"
+        },
+        {
+          "question": "What is 30% of 200?",
+          "options": [
+            "40",
+            "50",
+            "60",
+            "70"
+          ],
+          "answer": "60"
+        },
+        {
+          "question": "What is 13 × 13?",
+          "options": [
+            "159",
+            "171",
+            "169",
+            "179"
+          ],
+          "answer": "169"
+        },
+        {
+          "question": "What is the value of π (approx)?",
+          "options": [
+            "2.14",
+            "3.14",
+            "4.13",
+            "3.41"
+          ],
+          "answer": "3.14"
+        },
+        {
+          "question": "What is the area of a rectangle with sides 8 and 6?",
+          "options": [
+            "54",
+            "56",
+            "64",
+            "46"
+          ],
+          "answer": "56"
+        },
+        {
+          "question": "What is 0 divided by any non-zero number?",
+          "options": [
+            "0",
+            "1",
+            "Undefined",
+            "Infinity"
+          ],
+          "answer": "0"
+        },
+        {
+          "question": "What is 25% of 400?",
+          "options": [
+            "200",
+            "125",
+            "150",
+            "100"
+          ],
+          "answer": "125"
+        },
+        {
+          "question": "Which number is prime?",
+          "options": [
+            "21",
+            "25",
+            "31",
+            "27"
+          ],
+          "answer": "31"
+        },
+        {
+          "question": "What is 7 × 12?",
+          "options": [
+            "82",
+            "84",
+            "86",
+            "88"
+          ],
+          "answer": "84"
+        },
+        {
+          "question": "What is the median of [3, 7, 9, 12, 15]?",
+          "options": [
+            "9",
+            "7",
+            "12",
+            "10"
+          ],
+          "answer": "9"
+        },
+        {
+          "question": "What is ¾ as a decimal?",
+          "options": [
+            "0.5",
+            "0.75",
+            "0.65",
+            "0.8"
+          ],
+          "answer": "0.75"
+        },
+        {
+          "question": "What is the next prime after 19?",
+          "options": [
+            "20",
+            "21",
+            "23",
+            "25"
+          ],
+          "answer": "23"
+        },
+        {
+          "question": "What is the value of 10²?",
+          "options": [
+            "20",
+            "50",
+            "100",
+            "200"
+          ],
+          "answer": "100"
+        },
+        {
+          "question": "What is the smallest even number?",
+          "options": [
+            "1",
+            "0",
+            "2",
+            "-2"
+          ],
+          "answer": "0"
+        },
+        {
+          "question": "What is 45 ÷ 9?",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "answer": "5"
+        },
+        {
+          "question": "What is the circumference of a circle with radius 7?",
+          "options": [
+            "44",
+            "21",
+            "14",
+            "49"
+          ],
+          "answer": "44"
+        },
+        {
+          "question": "What is 5! (factorial)?",
+          "options": [
+            "100",
+            "120",
+            "60",
+            "24"
+          ],
+          "answer": "120"
+        },
+        {
+          "question": "What is the slope of the line y = 3x + 2?",
+          "options": [
+            "2",
+            "3",
+            "5",
+            "-3"
+          ],
+          "answer": "3"
+        },
+        {
+          "question": "What is the binary of decimal 5?",
+          "options": [
+            "110",
+            "111",
+            "101",
+            "100"
+          ],
+          "answer": "101"
+        },
+        {
+          "question": "What is log₁₀(1000)?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": "3"
+        },
+        {
+          "question": "What is the hypotenuse of a right triangle with legs 3 and 4?",
+          "options": [
+            "6",
+            "7",
+            "5",
+            "8"
+          ],
+          "answer": "5"
+        },
+        {
+          "question": "What is the derivative of x²?",
+          "options": [
+            "2x",
+            "x²",
+            "1",
+            "x"
+          ],
+          "answer": "2x"
+        },
+        {
+          "question": "What is the integral of 2x dx?",
+          "options": [
+            "x²",
+            "2x²",
+            "x³",
+            "ln(x)"
+          ],
+          "answer": "x²"
+        },
+        {
+          "question": "What is the probability of rolling a 3 on a fair 6-sided die?",
+          "options": [
+            "1/3",
+            "1/6",
+            "1/2",
+            "1/12"
+          ],
+          "answer": "1/6"
+        }
+      ]
+    },
+    {
+      "subject": "physics",
+      "data": [
+        {
+          "question": "What is the acceleration due to gravity on Earth?",
+          "options": [
+            "9.8 m/s²",
+            "10 m/s²",
+            "8.9 m/s²",
+            "12 m/s²"
+          ],
+          "answer": "9.8 m/s²"
+        },
+        {
+          "question": "What is the speed of light in vacuum?",
+          "options": [
+            "3 × 10⁸ m/s",
+            "3 × 10⁶ m/s",
+            "3 × 10⁵ m/s",
+            "3 × 10⁷ m/s"
+          ],
+          "answer": "3 × 10⁸ m/s"
+        },
+        {
+          "question": "Who formulated the laws of motion?",
+          "options": [
+            "Newton",
+            "Einstein",
+            "Galileo",
+            "Faraday"
+          ],
+          "answer": "Newton"
+        },
+        {
+          "question": "Which of these is a scalar quantity?",
+          "options": [
+            "Velocity",
+            "Force",
+            "Mass",
+            "Acceleration"
+          ],
+          "answer": "Mass"
+        },
+        {
+          "question": "What is the unit of electric current?",
+          "options": [
+            "Volt",
+            "Ampere",
+            "Ohm",
+            "Watt"
+          ],
+          "answer": "Ampere"
+        },
+        {
+          "question": "Energy cannot be:",
+          "options": [
+            "Created",
+            "Transferred",
+            "Converted",
+            "Measured"
+          ],
+          "answer": "Created"
+        },
+        {
+          "question": "What is the SI unit of force?",
+          "options": [
+            "Joule",
+            "Newton",
+            "Watt",
+            "Pascal"
+          ],
+          "answer": "Newton"
+        },
+        {
+          "question": "Frequency is measured in:",
+          "options": [
+            "Hertz",
+            "Newton",
+            "Ohm",
+            "Tesla"
+          ],
+          "answer": "Hertz"
+        },
+        {
+          "question": "Which of these is a vector quantity?",
+          "options": [
+            "Speed",
+            "Mass",
+            "Displacement",
+            "Temperature"
+          ],
+          "answer": "Displacement"
+        },
+        {
+          "question": "Ohm’s Law states:",
+          "options": [
+            "V = IR",
+            "F = ma",
+            "E = mc²",
+            "P = IV"
+          ],
+          "answer": "V = IR"
+        },
+        {
+          "question": "Which law explains why a ship floats?",
+          "options": [
+            "Newton’s first law",
+            "Archimedes’ principle",
+            "Coulomb’s law",
+            "Hooke’s law"
+          ],
+          "answer": "Archimedes’ principle"
+        },
+        {
+          "question": "What is the unit of pressure?",
+          "options": [
+            "Pascal",
+            "Newton",
+            "Joule",
+            "Watt"
+          ],
+          "answer": "Pascal"
+        },
+        {
+          "question": "Which particle is negatively charged?",
+          "options": [
+            "Proton",
+            "Neutron",
+            "Electron",
+            "Photon"
+          ],
+          "answer": "Electron"
+        },
+        {
+          "question": "Light behaves as:",
+          "options": [
+            "Wave",
+            "Particle",
+            "Both",
+            "None"
+          ],
+          "answer": "Both"
+        },
+        {
+          "question": "The law of conservation of momentum states:",
+          "options": [
+            "Momentum cannot change",
+            "Momentum can change",
+            "Total momentum is constant",
+            "Momentum is mass × velocity"
+          ],
+          "answer": "Total momentum is constant"
+        },
+        {
+          "question": "Which force keeps planets in orbit?",
+          "options": [
+            "Magnetic",
+            "Gravitational",
+            "Nuclear",
+            "Friction"
+          ],
+          "answer": "Gravitational"
+        },
+        {
+          "question": "Which phenomenon causes a rainbow?",
+          "options": [
+            "Reflection",
+            "Refraction",
+            "Diffraction",
+            "Dispersion"
+          ],
+          "answer": "Refraction"
+        },
+        {
+          "question": "Which color of light has the highest frequency?",
+          "options": [
+            "Red",
+            "Blue",
+            "Green",
+            "Yellow"
+          ],
+          "answer": "Blue"
+        },
+        {
+          "question": "The kinetic energy of a moving object depends on:",
+          "options": [
+            "Mass and velocity",
+            "Mass only",
+            "Velocity only",
+            "Acceleration"
+          ],
+          "answer": "Mass and velocity"
+        },
+        {
+          "question": "Which of these is a non-contact force?",
+          "options": [
+            "Friction",
+            "Tension",
+            "Gravity",
+            "Normal"
+          ],
+          "answer": "Gravity"
+        },
+        {
+          "question": "What does F = ma represent?",
+          "options": [
+            "Newton’s second law",
+            "Ohm’s law",
+            "Energy equation",
+            "Law of conservation"
+          ],
+          "answer": "Newton’s second law"
+        },
+        {
+          "question": "Which unit is used to measure energy?",
+          "options": [
+            "Joule",
+            "Newton",
+            "Watt",
+            "Pascal"
+          ],
+          "answer": "Joule"
+        },
+        {
+          "question": "The total energy of a closed system:",
+          "options": [
+            "Increases",
+            "Decreases",
+            "Remains constant",
+            "Fluctuates"
+          ],
+          "answer": "Remains constant"
+        },
+        {
+          "question": "Which law explains electric circuits in series and parallel?",
+          "options": [
+            "Faraday’s law",
+            "Ohm’s law",
+            "Coulomb’s law",
+            "Ampere’s law"
+          ],
+          "answer": "Ohm’s law"
+        },
+        {
+          "question": "Which particle has no charge?",
+          "options": [
+            "Proton",
+            "Electron",
+            "Neutron",
+            "Photon"
+          ],
+          "answer": "Neutron"
+        },
+        {
+          "question": "What is the relation between wavelength and frequency?",
+          "options": [
+            "Inverse",
+            "Direct",
+            "None",
+            "Exponential"
+          ],
+          "answer": "Inverse"
+        },
+        {
+          "question": "Sound cannot travel in:",
+          "options": [
+            "Solids",
+            "Liquids",
+            "Gas",
+            "Vacuum"
+          ],
+          "answer": "Vacuum"
+        },
+        {
+          "question": "The first law of thermodynamics is about:",
+          "options": [
+            "Energy conservation",
+            "Momentum",
+            "Motion",
+            "Pressure"
+          ],
+          "answer": "Energy conservation"
+        },
+        {
+          "question": "Which device measures electric current?",
+          "options": [
+            "Voltmeter",
+            "Ammeter",
+            "Ohmmeter",
+            "Wattmeter"
+          ],
+          "answer": "Ammeter"
+        },
+        {
+          "question": "Which wave does not require a medium?",
+          "options": [
+            "Sound",
+            "Water",
+            "Light",
+            "Seismic"
+          ],
+          "answer": "Light"
+        }
+      ]
+    },
+    {
+      "subject": "programming",
+      "data": [
+        [
+          {
+            "question": "Which language is primarily used for web development?",
+            "options": [
+              "Python",
+              "HTML",
+              "C++",
+              "Java"
+            ],
+            "answer": "HTML"
+          },
+          {
+            "question": "Which of these is a compiled language?",
+            "options": [
+              "Python",
+              "JavaScript",
+              "C++",
+              "HTML"
+            ],
+            "answer": "C++"
+          },
+          {
+            "question": "What does 'IDE' stand for?",
+            "options": [
+              "Internal Development Environment",
+              "Integrated Development Environment",
+              "Integrated Design Execution",
+              "Interface Development Engine"
+            ],
+            "answer": "Integrated Development Environment"
+          },
+          {
+            "question": "Which symbol is used for comments in Python?",
+            "options": [
+              "//",
+              "#",
+              "/*",
+              "<!--"
+            ],
+            "answer": "#"
+          },
+          {
+            "question": "Which language is used for iOS app development?",
+            "options": [
+              "Java",
+              "Swift",
+              "Python",
+              "PHP"
+            ],
+            "answer": "Swift"
+          },
+          {
+            "question": "Which data structure uses FIFO order?",
+            "options": [
+              "Stack",
+              "Queue",
+              "Linked List",
+              "Tree"
+            ],
+            "answer": "Queue"
+          },
+          {
+            "question": "Which operator is used for exponentiation in Python?",
+            "options": [
+              "^",
+              "**",
+              "%",
+              "//"
+            ],
+            "answer": "**"
+          },
+          {
+            "question": "Which language is known for statistical computing and data analysis?",
+            "options": [
+              "R",
+              "Java",
+              "C#",
+              "HTML"
+            ],
+            "answer": "R"
+          },
+          {
+            "question": "Which of these is a high-level language?",
+            "options": [
+              "Assembly",
+              "C++",
+              "Binary",
+              "Machine Code"
+            ],
+            "answer": "C++"
+          },
+          {
+            "question": "Which symbol is used to end a statement in Java?",
+            "options": [
+              ";",
+              "#",
+              "$",
+              "."
+            ],
+            "answer": ";"
+          },
+          {
+            "question": "Which programming paradigm uses objects and classes?",
+            "options": [
+              "Procedural",
+              "Functional",
+              "Object-Oriented",
+              "Logical"
+            ],
+            "answer": "Object-Oriented"
+          },
+          {
+            "question": "Which of these is used for version control?",
+            "options": [
+              "Git",
+              "Docker",
+              "Linux",
+              "AWS"
+            ],
+            "answer": "Git"
+          },
+          {
+            "question": "What does 'HTML' stand for?",
+            "options": [
+              "Hyper Text Markup Language",
+              "High Tech Markup Language",
+              "Hyperlink Text Markup Language",
+              "Hyperlink Type Markup Language"
+            ],
+            "answer": "Hyper Text Markup Language"
+          },
+          {
+            "question": "Which is used to style web pages?",
+            "options": [
+              "CSS",
+              "Python",
+              "JavaScript",
+              "C#"
+            ],
+            "answer": "CSS"
+          },
+          {
+            "question": "Which loop is guaranteed to run at least once?",
+            "options": [
+              "for",
+              "while",
+              "do-while",
+              "foreach"
+            ],
+            "answer": "do-while"
+          },
+          {
+            "question": "Which keyword is used to define a function in Python?",
+            "options": [
+              "def",
+              "function",
+              "func",
+              "define"
+            ],
+            "answer": "def"
+          },
+          {
+            "question": "Which language is primarily used for Android development?",
+            "options": [
+              "Java",
+              "Swift",
+              "Python",
+              "C"
+            ],
+            "answer": "Java"
+          },
+          {
+            "question": "Which of these is a frontend framework?",
+            "options": [
+              "React",
+              "Django",
+              "Flask",
+              "Laravel"
+            ],
+            "answer": "React"
+          },
+          {
+            "question": "Which operator checks equality in Python?",
+            "options": [
+              "=",
+              "==",
+              "===",
+              "!="
+            ],
+            "answer": "=="
+          },
+          {
+            "question": "Which data type is immutable in Python?",
+            "options": [
+              "List",
+              "Dictionary",
+              "Tuple",
+              "Set"
+            ],
+            "answer": "Tuple"
+          },
+          {
+            "question": "Which keyword is used to inherit a class in Python?",
+            "options": [
+              "extends",
+              "inherits",
+              "super",
+              "class"
+            ],
+            "answer": "class"
+          },
+          {
+            "question": "Which language is used for server-side scripting?",
+            "options": [
+              "PHP",
+              "HTML",
+              "CSS",
+              "JavaScript"
+            ],
+            "answer": "PHP"
+          },
+          {
+            "question": "Which of these is used for package management in Python?",
+            "options": [
+              "pip",
+              "npm",
+              "gem",
+              "yarn"
+            ],
+            "answer": "pip"
+          },
+          {
+            "question": "Which function outputs data to the console in JavaScript?",
+            "options": [
+              "print()",
+              "console.log()",
+              "echo()",
+              "write()"
+            ],
+            "answer": "console.log()"
+          },
+          {
+            "question": "Which keyword is used to declare a constant in JavaScript?",
+            "options": [
+              "let",
+              "var",
+              "const",
+              "final"
+            ],
+            "answer": "const"
+          },
+          {
+            "question": "Which of these is a logical operator in most programming languages?",
+            "options": [
+              "&&",
+              "++",
+              "--",
+              "**"
+            ],
+            "answer": "&&"
+          },
+          {
+            "question": "Which is a common way to handle errors in programming?",
+            "options": [
+              "try-catch",
+              "if-else",
+              "for-loop",
+              "switch"
+            ],
+            "answer": "try-catch"
+          },
+          {
+            "question": "Which of these is NOT a database language?",
+            "options": [
+              "SQL",
+              "MySQL",
+              "HTML",
+              "PostgreSQL"
+            ],
+            "answer": "HTML"
+          },
+          {
+            "question": "Which data structure uses LIFO order?",
+            "options": [
+              "Stack",
+              "Queue",
+              "Array",
+              "Graph"
+            ],
+            "answer": "Stack"
+          },
+          {
+            "question": "Which programming language was created by Guido van Rossum?",
+            "options": [
+              "Python",
+              "Java",
+              "C",
+              "Ruby"
+            ],
+            "answer": "Python"
+          }
+        ]
+      ]
+    },
+    {
+      "subject": "history",
+      "data": [
+        {
+          "question": "Who was the first President of the United States?",
+          "options": [
+            "George Washington",
+            "Abraham Lincoln",
+            "Thomas Jefferson",
+            "John Adams"
+          ],
+          "answer": "George Washington"
+        },
+        {
+          "question": "In which year did World War II end?",
+          "options": [
+            "1945",
+            "1940",
+            "1939",
+            "1950"
+          ],
+          "answer": "1945"
+        },
+        {
+          "question": "Who discovered America in 1492?",
+          "options": [
+            "Christopher Columbus",
+            "Ferdinand Magellan",
+            "Amerigo Vespucci",
+            "Leif Erikson"
+          ],
+          "answer": "Christopher Columbus"
+        },
+        {
+          "question": "Which empire was ruled by Julius Caesar?",
+          "options": [
+            "Roman Empire",
+            "Greek Empire",
+            "Ottoman Empire",
+            "Persian Empire"
+          ],
+          "answer": "Roman Empire"
+        },
+        {
+          "question": "The Great Fire of London occurred in which year?",
+          "options": [
+            "1666",
+            "1600",
+            "1707",
+            "1750"
+          ],
+          "answer": "1666"
+        },
+        {
+          "question": "Who was the British Prime Minister during most of World War II?",
+          "options": [
+            "Winston Churchill",
+            "Neville Chamberlain",
+            "Clement Attlee",
+            "Margaret Thatcher"
+          ],
+          "answer": "Winston Churchill"
+        },
+        {
+          "question": "The Cold War was mainly between which two countries?",
+          "options": [
+            "USA and USSR",
+            "USA and Germany",
+            "UK and France",
+            "China and Japan"
+          ],
+          "answer": "USA and USSR"
+        },
+        {
+          "question": "Who was the first Emperor of China?",
+          "options": [
+            "Qin Shi Huang",
+            "Liu Bang",
+            "Sun Yat-sen",
+            "Kublai Khan"
+          ],
+          "answer": "Qin Shi Huang"
+        },
+        {
+          "question": "The French Revolution began in which year?",
+          "options": [
+            "1789",
+            "1776",
+            "1804",
+            "1799"
+          ],
+          "answer": "1789"
+        },
+        {
+          "question": "Who wrote the 'I Have a Dream' speech?",
+          "options": [
+            "Martin Luther King Jr.",
+            "Malcolm X",
+            "Frederick Douglass",
+            "Rosa Parks"
+          ],
+          "answer": "Martin Luther King Jr."
+        },
+        {
+          "question": "Which country was divided by the Berlin Wall?",
+          "options": [
+            "Germany",
+            "Poland",
+            "France",
+            "Italy"
+          ],
+          "answer": "Germany"
+        },
+        {
+          "question": "Who was known as the 'Maid of Orléans'?",
+          "options": [
+            "Joan of Arc",
+            "Marie Antoinette",
+            "Catherine de Medici",
+            "Eleanor of Aquitaine"
+          ],
+          "answer": "Joan of Arc"
+        },
+        {
+          "question": "Which war was fought between the North and South regions in the USA?",
+          "options": [
+            "Civil War",
+            "World War I",
+            "War of 1812",
+            "Revolutionary War"
+          ],
+          "answer": "Civil War"
+        },
+        {
+          "question": "Who was the leader of the Soviet Union during World War II?",
+          "options": [
+            "Joseph Stalin",
+            "Vladimir Lenin",
+            "Nikita Khrushchev",
+            "Leon Trotsky"
+          ],
+          "answer": "Joseph Stalin"
+        },
+        {
+          "question": "What was the main cause of the American Revolution?",
+          "options": [
+            "Taxation without representation",
+            "Slavery",
+            "Industrialization",
+            "Immigration"
+          ],
+          "answer": "Taxation without representation"
+        },
+        {
+          "question": "Which ancient civilization built the pyramids?",
+          "options": [
+            "Egyptians",
+            "Romans",
+            "Greeks",
+            "Mesopotamians"
+          ],
+          "answer": "Egyptians"
+        },
+        {
+          "question": "Who was the first woman to fly solo across the Atlantic Ocean?",
+          "options": [
+            "Amelia Earhart",
+            "Valentina Tereshkova",
+            "Bessie Coleman",
+            "Harriet Quimby"
+          ],
+          "answer": "Amelia Earhart"
+        },
+        {
+          "question": "The Renaissance began in which country?",
+          "options": [
+            "Italy",
+            "France",
+            "England",
+            "Germany"
+          ],
+          "answer": "Italy"
+        },
+        {
+          "question": "Which treaty ended World War I?",
+          "options": [
+            "Treaty of Versailles",
+            "Treaty of Paris",
+            "Treaty of Ghent",
+            "Treaty of Tordesillas"
+          ],
+          "answer": "Treaty of Versailles"
+        },
+        {
+          "question": "Who was the first man to walk on the moon?",
+          "options": [
+            "Neil Armstrong",
+            "Buzz Aldrin",
+            "Yuri Gagarin",
+            "Michael Collins"
+          ],
+          "answer": "Neil Armstrong"
+        },
+        {
+          "question": "Which ancient civilization is known for the Code of Hammurabi?",
+          "options": [
+            "Babylonian",
+            "Egyptian",
+            "Greek",
+            "Roman"
+          ],
+          "answer": "Babylonian"
+        },
+        {
+          "question": "Who led India’s nonviolent independence movement?",
+          "options": [
+            "Mahatma Gandhi",
+            "Jawaharlal Nehru",
+            "Indira Gandhi",
+            "Subhas Chandra Bose"
+          ],
+          "answer": "Mahatma Gandhi"
+        },
+        {
+          "question": "Which war was fought from 1939 to 1945?",
+          "options": [
+            "World War II",
+            "World War I",
+            "Korean War",
+            "Vietnam War"
+          ],
+          "answer": "World War II"
+        },
+        {
+          "question": "Who was the last Emperor of Russia?",
+          "options": [
+            "Nicholas II",
+            "Peter the Great",
+            "Alexander III",
+            "Ivan IV"
+          ],
+          "answer": "Nicholas II"
+        },
+        {
+          "question": "Which ancient civilization developed democracy?",
+          "options": [
+            "Greek",
+            "Roman",
+            "Egyptian",
+            "Persian"
+          ],
+          "answer": "Greek"
+        },
+        {
+          "question": "The fall of Constantinople occurred in which year?",
+          "options": [
+            "1453",
+            "1492",
+            "1204",
+            "1521"
+          ],
+          "answer": "1453"
+        },
+        {
+          "question": "Who was the first Chancellor of Germany?",
+          "options": [
+            "Otto von Bismarck",
+            "Adolf Hitler",
+            "Konrad Adenauer",
+            "Helmut Kohl"
+          ],
+          "answer": "Otto von Bismarck"
+        },
+        {
+          "question": "The Industrial Revolution began in which country?",
+          "options": [
+            "England",
+            "Germany",
+            "USA",
+            "France"
+          ],
+          "answer": "England"
+        },
+        {
+          "question": "Which explorer circumnavigated the globe first?",
+          "options": [
+            "Ferdinand Magellan",
+            "Christopher Columbus",
+            "Vasco da Gama",
+            "Marco Polo"
+          ],
+          "answer": "Ferdinand Magellan"
+        },
+        {
+          "question": "Who was the first President of South Africa after apartheid?",
+          "options": [
+            "Nelson Mandela",
+            "F. W. de Klerk",
+            "Thabo Mbeki",
+            "Jacob Zuma"
+          ],
+          "answer": "Nelson Mandela"
+        }
+      ]
+    },
+    {
+      "subject": "politics",
+      "data": [
+        {
+          "question": "Who is known as the 'Father of the Constitution' in the USA?",
+          "options": [
+            "James Madison",
+            "George Washington",
+            "Thomas Jefferson",
+            "Alexander Hamilton"
+          ],
+          "answer": "James Madison"
+        },
+        {
+          "question": "Which political system is based on citizens voting for representatives?",
+          "options": [
+            "Democracy",
+            "Monarchy",
+            "Dictatorship",
+            "Oligarchy"
+          ],
+          "answer": "Democracy"
+        },
+        {
+          "question": "Who was the first female Prime Minister of the UK?",
+          "options": [
+            "Margaret Thatcher",
+            "Theresa May",
+            "Angela Merkel",
+            "Indira Gandhi"
+          ],
+          "answer": "Margaret Thatcher"
+        },
+        {
+          "question": "What is the main legislative body in the United States called?",
+          "options": [
+            "Congress",
+            "Parliament",
+            "Senate",
+            "House of Lords"
+          ],
+          "answer": "Congress"
+        },
+        {
+          "question": "Which ideology advocates for classless society and communal ownership?",
+          "options": [
+            "Communism",
+            "Capitalism",
+            "Liberalism",
+            "Conservatism"
+          ],
+          "answer": "Communism"
+        },
+        {
+          "question": "Who wrote 'The Prince'?",
+          "options": [
+            "Niccolò Machiavelli",
+            "Plato",
+            "John Locke",
+            "Thomas Hobbes"
+          ],
+          "answer": "Niccolò Machiavelli"
+        },
+        {
+          "question": "Which system divides power between national and state governments?",
+          "options": [
+            "Federalism",
+            "Confederation",
+            "Unitary",
+            "Autocracy"
+          ],
+          "answer": "Federalism"
+        },
+        {
+          "question": "The UN Security Council has how many permanent members?",
+          "options": [
+            "5",
+            "10",
+            "15",
+            "7"
+          ],
+          "answer": "5"
+        },
+        {
+          "question": "Which political ideology supports free market economy?",
+          "options": [
+            "Capitalism",
+            "Socialism",
+            "Communism",
+            "Feudalism"
+          ],
+          "answer": "Capitalism"
+        },
+        {
+          "question": "What does the term 'checks and balances' refer to?",
+          "options": [
+            "Separation of powers",
+            "Direct democracy",
+            "Federalism",
+            "Civil liberties"
+          ],
+          "answer": "Separation of powers"
+        },
+        {
+          "question": "Who was the first President of the United States?",
+          "options": [
+            "George Washington",
+            "John Adams",
+            "Thomas Jefferson",
+            "James Madison"
+          ],
+          "answer": "George Washington"
+        },
+        {
+          "question": "Which document declared the independence of the United States?",
+          "options": [
+            "Declaration of Independence",
+            "Constitution",
+            "Bill of Rights",
+            "Federalist Papers"
+          ],
+          "answer": "Declaration of Independence"
+        },
+        {
+          "question": "Which political system is ruled by a single leader with absolute power?",
+          "options": [
+            "Dictatorship",
+            "Democracy",
+            "Monarchy",
+            "Oligarchy"
+          ],
+          "answer": "Dictatorship"
+        },
+        {
+          "question": "What is the highest court in the United States?",
+          "options": [
+            "Supreme Court",
+            "Court of Appeals",
+            "District Court",
+            "Constitutional Court"
+          ],
+          "answer": "Supreme Court"
+        },
+        {
+          "question": "Which ideology emphasizes tradition, authority, and social stability?",
+          "options": [
+            "Conservatism",
+            "Liberalism",
+            "Socialism",
+            "Anarchism"
+          ],
+          "answer": "Conservatism"
+        },
+        {
+          "question": "Who is the head of government in a parliamentary system?",
+          "options": [
+            "Prime Minister",
+            "President",
+            "Monarch",
+            "Chancellor"
+          ],
+          "answer": "Prime Minister"
+        },
+        {
+          "question": "Which international organization was founded after World War II to promote peace?",
+          "options": [
+            "United Nations",
+            "NATO",
+            "League of Nations",
+            "EU"
+          ],
+          "answer": "United Nations"
+        },
+        {
+          "question": "The principle of 'majority rule' is associated with which system?",
+          "options": [
+            "Democracy",
+            "Monarchy",
+            "Communism",
+            "Oligarchy"
+          ],
+          "answer": "Democracy"
+        },
+        {
+          "question": "Who proposed the theory of social contract?",
+          "options": [
+            "John Locke",
+            "Karl Marx",
+            "Niccolò Machiavelli",
+            "Adam Smith"
+          ],
+          "answer": "John Locke"
+        },
+        {
+          "question": "Which country has a one-party political system?",
+          "options": [
+            "China",
+            "USA",
+            "UK",
+            "France"
+          ],
+          "answer": "China"
+        },
+        {
+          "question": "What does 'bicameral' mean in government?",
+          "options": [
+            "Two chambers",
+            "Single chamber",
+            "Three branches",
+            "Four divisions"
+          ],
+          "answer": "Two chambers"
+        },
+        {
+          "question": "Who is the current Secretary-General of the United Nations?",
+          "options": [
+            "António Guterres",
+            "Ban Ki-moon",
+            "Kofi Annan",
+            "Boutros Boutros-Ghali"
+          ],
+          "answer": "António Guterres"
+        },
+        {
+          "question": "Which amendment guarantees freedom of speech in the USA?",
+          "options": [
+            "First Amendment",
+            "Second Amendment",
+            "Fifth Amendment",
+            "Tenth Amendment"
+          ],
+          "answer": "First Amendment"
+        },
+        {
+          "question": "What is a referendum?",
+          "options": [
+            "A direct vote by citizens on an issue",
+            "A law passed by Congress",
+            "A court decision",
+            "A political party election"
+          ],
+          "answer": "A direct vote by citizens on an issue"
+        },
+        {
+          "question": "Which political system has a monarch with limited powers?",
+          "options": [
+            "Constitutional Monarchy",
+            "Absolute Monarchy",
+            "Dictatorship",
+            "Oligarchy"
+          ],
+          "answer": "Constitutional Monarchy"
+        },
+        {
+          "question": "Who wrote 'On Liberty'?",
+          "options": [
+            "John Stuart Mill",
+            "Plato",
+            "Aristotle",
+            "Thomas Hobbes"
+          ],
+          "answer": "John Stuart Mill"
+        },
+        {
+          "question": "Which organization promotes economic cooperation in Europe?",
+          "options": [
+            "European Union",
+            "NATO",
+            "UNESCO",
+            "OPEC"
+          ],
+          "answer": "European Union"
+        },
+        {
+          "question": "Who was the leader of the Soviet Union during the Cuban Missile Crisis?",
+          "options": [
+            "Nikita Khrushchev",
+            "Joseph Stalin",
+            "Leonid Brezhnev",
+            "Mikhail Gorbachev"
+          ],
+          "answer": "Nikita Khrushchev"
+        },
+        {
+          "question": "What is gerrymandering?",
+          "options": [
+            "Manipulating electoral districts for advantage",
+            "Voting system reform",
+            "Campaign financing",
+            "Political lobbying"
+          ],
+          "answer": "Manipulating electoral districts for advantage"
+        },
+        {
+          "question": "Which political system is characterized by state ownership of resources?",
+          "options": [
+            "Socialism",
+            "Capitalism",
+            "Liberalism",
+            "Anarchism"
+          ],
+          "answer": "Socialism"
+        }
+      ]
+    }
+  ]
+}
