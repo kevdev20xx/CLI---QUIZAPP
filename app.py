@@ -23,15 +23,16 @@ what was the correct answer for each one failing one
 
 print("QUIZ GAME")
 
-
+'''
 # Open the JSON file
 with open("data_for_quiz.json", "r") as file:
     data = json.load(file)  # Converts JSON into Python dict
+'''
 
 # Access data
 
 
-while True:
+'''while True:
     quiz_subjects = ["mathematics", "physics", "programming","history","politics"]
     subject_picked = input("Please select a subject between mathematics, physics, programming, history and politics ")
     subject_data = []
@@ -75,3 +76,31 @@ while True:
         if question["answer"] == question["options"][user_answer_letter]:
             score_tracking+=10
     print(f"It's done, your score is {score_tracking}")
+
+'''
+
+# Open the JSON file
+with open("data_for_quiz.json", "r") as file:
+    data = json.load(file)  # Converts JSON into Python dict
+
+data = data["data"]
+quiz_subjects = ["mathematics", "physics", "programming","history","politics"]
+print("Select a subject:\n")
+counter = 0
+for subject in quiz_subjects:
+    counter+=1
+    print(f"{counter}. {subject}\n")
+selected_subject = input()
+
+'''Select the right data to be displayed'''
+data_for_subject = []
+for subject in data:
+    if subject["subject"] == selected_subject:
+        data_for_subject = subject["data"]
+        print(data_for_subject)
+
+'''Select the questions'''
+random_questions = 0
+
+while random_questions <= 10:
+    
