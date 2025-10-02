@@ -44,12 +44,13 @@ while True:
         rng_n = random.randint(0,29)
         if rng_n not in subject_rng_indexes:
             subject_rng_indexes.append(rng_n)
-            subject_questions.append(subject_data[rng_n])
+            subject_item = subject_data[rng_n]
+            subject_questions.append(subject_item)
 
 
 
 
-    user_score = 0
+    score_tracking = 0
     user_failed_ = []
     user_good_ones = []
     user_bad_ones = []
@@ -72,5 +73,5 @@ while True:
         if user_answer_letter == "D" or user_answer_letter == "d":
             user_answer_number = 3
         if question["answer"] == question["options"][user_answer_letter]:
-            user_score+=10
-    print(f"It's done, your score is {user_score}")
+            score_tracking+=10
+    print(f"It's done, your score is {score_tracking}")
